@@ -656,5 +656,19 @@
   "bars1": 13952,
   "news": 1,
   "report_marks": 8
+ },
+ {
+  "date": "2026-09-18",
+  "ticker": "TNMG",
+  "file": "alpaca_export/2026-09-18/TNMG.json.gz",
+  "bytes": 752842,
+  "raw_bytes": 5163245,
+  "raw": false,
+  "trades": 389326,
+  "quotes": 104425,
+  "bars10": 1503,
+  "bars1": 13024,
+  "news": 1,
+  "report_marks": 6
  }
 ]
