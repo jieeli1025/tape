@@ -337,6 +337,20 @@
  },
  {
   "date": "2026-08-31",
+  "ticker": "WCT",
+  "file": "alpaca_export/2026-08-31/WCT.json.gz",
+  "bytes": 117033,
+  "raw_bytes": 1102983,
+  "raw": false,
+  "trades": 5654,
+  "quotes": 3692,
+  "bars10": 1105,
+  "bars1": 2047,
+  "news": 1,
+  "report_marks": 2
+ },
+ {
+  "date": "2026-08-31",
   "ticker": "ZDGE",
   "file": "alpaca_export/2026-08-31/ZDGE.json.gz",
   "bytes": 142551,
