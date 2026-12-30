@@ -460,5 +460,19 @@
   "bars1": 13386,
   "news": 1,
   "report_marks": 6
+ },
+ {
+  "date": "2026-09-09",
+  "ticker": "ACCL",
+  "file": "alpaca_export/2026-09-09/ACCL.json.gz",
+  "bytes": 365280,
+  "raw_bytes": 3281878,
+  "raw": false,
+  "trades": 35532,
+  "quotes": 22755,
+  "bars10": 2276,
+  "bars1": 7139,
+  "news": 1,
+  "report_marks": 11
  }
 ]
