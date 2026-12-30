@@ -222,5 +222,19 @@
   "bars1": 4446,
   "news": 1,
   "report_marks": 5
+ },
+ {
+  "date": "2026-08-26",
+  "ticker": "SDOT",
+  "file": "alpaca_export/2026-08-26/SDOT.json.gz",
+  "bytes": 518797,
+  "raw_bytes": 4557956,
+  "raw": false,
+  "trades": 37698,
+  "quotes": 11104,
+  "bars10": 2631,
+  "bars1": 10238,
+  "news": 3,
+  "report_marks": 3
  }
 ]
