@@ -68,5 +68,19 @@
   "bars1": 16042,
   "news": 1,
   "report_marks": 18
+ },
+ {
+  "date": "2026-08-21",
+  "ticker": "SUGP",
+  "file": "alpaca_export/2026-08-21/SUGP.json.gz",
+  "bytes": 1252060,
+  "raw_bytes": 9689723,
+  "raw": false,
+  "trades": 359559,
+  "quotes": 129189,
+  "bars10": 2880,
+  "bars1": 24539,
+  "news": 1,
+  "report_marks": 14
  }
 ]
