@@ -838,5 +838,19 @@
   "bars1": 9524,
   "news": 1,
   "report_marks": 3
+ },
+ {
+  "date": "2026-09-28",
+  "ticker": "LABT",
+  "file": "alpaca_export/2026-09-28/LABT.json.gz",
+  "bytes": 486613,
+  "raw_bytes": 3861360,
+  "raw": false,
+  "trades": 249703,
+  "quotes": 138449,
+  "bars10": 1419,
+  "bars1": 9442,
+  "news": 1,
+  "report_marks": 3
  }
 ]
