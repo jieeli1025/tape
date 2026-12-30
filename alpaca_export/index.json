@@ -40,5 +40,19 @@
   "bars1": 18021,
   "news": 1,
   "report_marks": 21
+ },
+ {
+  "date": "2026-08-17",
+  "ticker": "FIEE",
+  "file": "alpaca_export/2026-08-17/FIEE.json.gz",
+  "bytes": 548504,
+  "raw_bytes": 4722150,
+  "raw": false,
+  "trades": 49989,
+  "quotes": 14776,
+  "bars10": 2710,
+  "bars1": 10846,
+  "news": 1,
+  "report_marks": 11
  }
 ]
