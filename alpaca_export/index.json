@@ -365,6 +365,20 @@
  },
  {
   "date": "2026-09-02",
+  "ticker": "BIAF",
+  "file": "alpaca_export/2026-09-02/BIAF.json.gz",
+  "bytes": 694573,
+  "raw_bytes": 4873234,
+  "raw": false,
+  "trades": 383960,
+  "quotes": 103042,
+  "bars10": 2128,
+  "bars1": 11525,
+  "news": 1,
+  "report_marks": 11
+ },
+ {
+  "date": "2026-09-02",
   "ticker": "LHAI",
   "file": "alpaca_export/2026-09-02/LHAI.json.gz",
   "bytes": 661265,
