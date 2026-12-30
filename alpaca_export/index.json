@@ -841,6 +841,20 @@
  },
  {
   "date": "2026-09-28",
+  "ticker": "FFAI",
+  "file": "alpaca_export/2026-09-28/FFAI.json.gz",
+  "bytes": 214829,
+  "raw_bytes": 2184063,
+  "raw": false,
+  "trades": 14575,
+  "quotes": 22020,
+  "bars10": 1891,
+  "bars1": 4329,
+  "news": 1,
+  "report_marks": 1
+ },
+ {
+  "date": "2026-09-28",
   "ticker": "LABT",
   "file": "alpaca_export/2026-09-28/LABT.json.gz",
   "bytes": 486613,
