@@ -113,6 +113,20 @@
  },
  {
   "date": "2026-08-24",
+  "ticker": "BCTX",
+  "file": "alpaca_export/2026-08-24/BCTX.json.gz",
+  "bytes": 291091,
+  "raw_bytes": 2366591,
+  "raw": false,
+  "trades": 93610,
+  "quotes": 35683,
+  "bars10": 1421,
+  "bars1": 5324,
+  "news": 2,
+  "report_marks": 8
+ },
+ {
+  "date": "2026-08-24",
   "ticker": "SGLY",
   "file": "alpaca_export/2026-08-24/SGLY.json.gz",
   "bytes": 210575,
