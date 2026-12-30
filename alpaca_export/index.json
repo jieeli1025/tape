@@ -295,6 +295,20 @@
  },
  {
   "date": "2026-08-31",
+  "ticker": "MEDS",
+  "file": "alpaca_export/2026-08-31/MEDS.json.gz",
+  "bytes": 198548,
+  "raw_bytes": 1625191,
+  "raw": false,
+  "trades": 30289,
+  "quotes": 15273,
+  "bars10": 1076,
+  "bars1": 3460,
+  "news": 1,
+  "report_marks": 7
+ },
+ {
+  "date": "2026-08-31",
   "ticker": "SQFT",
   "file": "alpaca_export/2026-08-31/SQFT.json.gz",
   "bytes": 119397,
