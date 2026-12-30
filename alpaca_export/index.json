@@ -390,5 +390,19 @@
   "bars1": 12941,
   "news": 1,
   "report_marks": 3
+ },
+ {
+  "date": "2026-09-04",
+  "ticker": "SGRX",
+  "file": "alpaca_export/2026-09-04/SGRX.json.gz",
+  "bytes": 1041613,
+  "raw_bytes": 8187753,
+  "raw": false,
+  "trades": 169115,
+  "quotes": 69093,
+  "bars10": 2788,
+  "bars1": 20448,
+  "news": 1,
+  "report_marks": 9
  }
 ]
