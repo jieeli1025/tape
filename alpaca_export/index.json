@@ -740,5 +740,19 @@
   "bars1": 26076,
   "news": 1,
   "report_marks": 17
+ },
+ {
+  "date": "2026-09-21",
+  "ticker": "LOBO",
+  "file": "alpaca_export/2026-09-21/LOBO.json.gz",
+  "bytes": 1058647,
+  "raw_bytes": 8045154,
+  "raw": false,
+  "trades": 330085,
+  "quotes": 122574,
+  "bars10": 2753,
+  "bars1": 19391,
+  "news": 1,
+  "report_marks": 4
  }
 ]
