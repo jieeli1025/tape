@@ -169,6 +169,20 @@
  },
  {
   "date": "2026-08-25",
+  "ticker": "AMIX",
+  "file": "alpaca_export/2026-08-25/AMIX.json.gz",
+  "bytes": 1191064,
+  "raw_bytes": 9095948,
+  "raw": false,
+  "trades": 287301,
+  "quotes": 69219,
+  "bars10": 2880,
+  "bars1": 23045,
+  "news": 1,
+  "report_marks": 7
+ },
+ {
+  "date": "2026-08-25",
   "ticker": "PMI",
   "file": "alpaca_export/2026-08-25/PMI.json.gz",
   "bytes": 659138,
