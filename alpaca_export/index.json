@@ -362,5 +362,19 @@
   "bars1": 2570,
   "news": 1,
   "report_marks": 2
+ },
+ {
+  "date": "2026-09-02",
+  "ticker": "LHAI",
+  "file": "alpaca_export/2026-09-02/LHAI.json.gz",
+  "bytes": 661265,
+  "raw_bytes": 5182442,
+  "raw": false,
+  "trades": 253668,
+  "quotes": 109215,
+  "bars10": 1443,
+  "bars1": 12941,
+  "news": 1,
+  "report_marks": 3
  }
 ]
