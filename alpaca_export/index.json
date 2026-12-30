@@ -908,5 +908,19 @@
   "bars1": 7944,
   "news": 1,
   "report_marks": 5
+ },
+ {
+  "date": "2026-09-30",
+  "ticker": "BIYA",
+  "file": "alpaca_export/2026-09-30/BIYA.json.gz",
+  "bytes": 470933,
+  "raw_bytes": 4116231,
+  "raw": false,
+  "trades": 73896,
+  "quotes": 27855,
+  "bars10": 2456,
+  "bars1": 9287,
+  "news": 1,
+  "report_marks": 12
  }
 ]
