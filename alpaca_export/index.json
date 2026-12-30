@@ -309,6 +309,20 @@
  },
  {
   "date": "2026-08-31",
+  "ticker": "PFSA",
+  "file": "alpaca_export/2026-08-31/PFSA.json.gz",
+  "bytes": 134745,
+  "raw_bytes": 1182770,
+  "raw": false,
+  "trades": 7693,
+  "quotes": 3472,
+  "bars10": 902,
+  "bars1": 2486,
+  "news": 1,
+  "report_marks": 3
+ },
+ {
+  "date": "2026-08-31",
   "ticker": "SQFT",
   "file": "alpaca_export/2026-08-31/SQFT.json.gz",
   "bytes": 119397,
