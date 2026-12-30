@@ -519,6 +519,20 @@
  },
  {
   "date": "2026-09-10",
+  "ticker": "CULP",
+  "file": "alpaca_export/2026-09-10/CULP.json.gz",
+  "bytes": 213375,
+  "raw_bytes": 2068688,
+  "raw": false,
+  "trades": 10407,
+  "quotes": 6166,
+  "bars10": 1906,
+  "bars1": 4055,
+  "news": 1,
+  "report_marks": 4
+ },
+ {
+  "date": "2026-09-10",
   "ticker": "DFNS",
   "file": "alpaca_export/2026-09-10/DFNS.json.gz",
   "bytes": 240381,
