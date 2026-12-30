@@ -922,5 +922,19 @@
   "bars1": 9287,
   "news": 1,
   "report_marks": 12
+ },
+ {
+  "date": "2026-09-30",
+  "ticker": "NAMM",
+  "file": "alpaca_export/2026-09-30/NAMM.json.gz",
+  "bytes": 85828,
+  "raw_bytes": 855252,
+  "raw": false,
+  "trades": 4741,
+  "quotes": 3683,
+  "bars10": 938,
+  "bars1": 1507,
+  "news": 1,
+  "report_marks": 2
  }
 ]
