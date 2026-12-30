@@ -292,5 +292,19 @@
   "bars1": 10728,
   "news": 1,
   "report_marks": 8
+ },
+ {
+  "date": "2026-08-31",
+  "ticker": "SQFT",
+  "file": "alpaca_export/2026-08-31/SQFT.json.gz",
+  "bytes": 119397,
+  "raw_bytes": 1014852,
+  "raw": false,
+  "trades": 14027,
+  "quotes": 6138,
+  "bars10": 893,
+  "bars1": 2011,
+  "news": 1,
+  "report_marks": 8
  }
 ]
