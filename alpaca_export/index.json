@@ -169,6 +169,20 @@
  },
  {
   "date": "2026-08-25",
+  "ticker": "PMI",
+  "file": "alpaca_export/2026-08-25/PMI.json.gz",
+  "bytes": 659138,
+  "raw_bytes": 4935888,
+  "raw": false,
+  "trades": 189086,
+  "quotes": 44835,
+  "bars10": 2284,
+  "bars1": 11703,
+  "news": 1,
+  "report_marks": 7
+ },
+ {
+  "date": "2026-08-25",
   "ticker": "WLDS",
   "file": "alpaca_export/2026-08-25/WLDS.json.gz",
   "bytes": 238966,
