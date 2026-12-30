@@ -127,6 +127,20 @@
  },
  {
   "date": "2026-08-24",
+  "ticker": "EXYN",
+  "file": "alpaca_export/2026-08-24/EXYN.json.gz",
+  "bytes": 125456,
+  "raw_bytes": 1130631,
+  "raw": false,
+  "trades": 5930,
+  "quotes": 5392,
+  "bars10": 1053,
+  "bars1": 2191,
+  "news": 1,
+  "report_marks": 2
+ },
+ {
+  "date": "2026-08-24",
   "ticker": "LUCY",
   "file": "alpaca_export/2026-08-24/LUCY.json.gz",
   "bytes": 834714,
