@@ -488,5 +488,19 @@
   "bars1": 3982,
   "news": 1,
   "report_marks": 8
+ },
+ {
+  "date": "2026-09-10",
+  "ticker": "ATTT",
+  "file": "alpaca_export/2026-09-10/ATTT.json.gz",
+  "bytes": 1090599,
+  "raw_bytes": 8288973,
+  "raw": false,
+  "trades": 160332,
+  "quotes": 40706,
+  "bars10": 2865,
+  "bars1": 20737,
+  "news": 1,
+  "report_marks": 7
  }
 ]
