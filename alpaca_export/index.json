@@ -810,5 +810,19 @@
   "bars1": 4749,
   "news": 2,
   "report_marks": 6
+ },
+ {
+  "date": "2026-09-24",
+  "ticker": "PFSA",
+  "file": "alpaca_export/2026-09-24/PFSA.json.gz",
+  "bytes": 879608,
+  "raw_bytes": 6122845,
+  "raw": false,
+  "trades": 514798,
+  "quotes": 157034,
+  "bars10": 1697,
+  "bars1": 15431,
+  "news": 1,
+  "report_marks": 6
  }
 ]
