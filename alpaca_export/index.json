@@ -183,6 +183,20 @@
  },
  {
   "date": "2026-08-25",
+  "ticker": "GRML",
+  "file": "alpaca_export/2026-08-25/GRML.json.gz",
+  "bytes": 371172,
+  "raw_bytes": 3355815,
+  "raw": false,
+  "trades": 25430,
+  "quotes": 10396,
+  "bars10": 1616,
+  "bars1": 7894,
+  "news": 2,
+  "report_marks": 4
+ },
+ {
+  "date": "2026-08-25",
   "ticker": "PMI",
   "file": "alpaca_export/2026-08-25/PMI.json.gz",
   "bytes": 659138,
