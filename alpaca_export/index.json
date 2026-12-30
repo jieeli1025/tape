@@ -572,5 +572,19 @@
   "bars1": 20798,
   "news": 1,
   "report_marks": 12
+ },
+ {
+  "date": "2026-09-15",
+  "ticker": "XHLD",
+  "file": "alpaca_export/2026-09-15/XHLD.json.gz",
+  "bytes": 107522,
+  "raw_bytes": 927565,
+  "raw": false,
+  "trades": 8584,
+  "quotes": 6361,
+  "bars10": 816,
+  "bars1": 1849,
+  "news": 1,
+  "report_marks": 2
  }
 ]
