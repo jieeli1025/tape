@@ -698,5 +698,19 @@
   "bars1": 13024,
   "news": 1,
   "report_marks": 6
+ },
+ {
+  "date": "2026-09-18",
+  "ticker": "XRTX",
+  "file": "alpaca_export/2026-09-18/XRTX.json.gz",
+  "bytes": 267973,
+  "raw_bytes": 2299117,
+  "raw": false,
+  "trades": 33352,
+  "quotes": 17461,
+  "bars10": 1529,
+  "bars1": 5007,
+  "news": 1,
+  "report_marks": 5
  }
 ]
