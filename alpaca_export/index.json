@@ -852,5 +852,19 @@
   "bars1": 9442,
   "news": 1,
   "report_marks": 3
+ },
+ {
+  "date": "2026-09-28",
+  "ticker": "MEDS",
+  "file": "alpaca_export/2026-09-28/MEDS.json.gz",
+  "bytes": 897896,
+  "raw_bytes": 6981930,
+  "raw": false,
+  "trades": 240638,
+  "quotes": 180301,
+  "bars10": 2216,
+  "bars1": 17473,
+  "news": 1,
+  "report_marks": 12
  }
 ]
