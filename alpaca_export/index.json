@@ -236,5 +236,19 @@
   "bars1": 10238,
   "news": 3,
   "report_marks": 3
+ },
+ {
+  "date": "2026-08-26",
+  "ticker": "SWVL",
+  "file": "alpaca_export/2026-08-26/SWVL.json.gz",
+  "bytes": 122877,
+  "raw_bytes": 1208134,
+  "raw": false,
+  "trades": 4974,
+  "quotes": 2842,
+  "bars10": 1336,
+  "bars1": 2139,
+  "news": 1,
+  "report_marks": 3
  }
 ]
