@@ -701,6 +701,20 @@
  },
  {
   "date": "2026-09-18",
+  "ticker": "TPST",
+  "file": "alpaca_export/2026-09-18/TPST.json.gz",
+  "bytes": 140576,
+  "raw_bytes": 1330581,
+  "raw": false,
+  "trades": 7145,
+  "quotes": 4461,
+  "bars10": 1115,
+  "bars1": 2636,
+  "news": 1,
+  "report_marks": 6
+ },
+ {
+  "date": "2026-09-18",
   "ticker": "XRTX",
   "file": "alpaca_export/2026-09-18/XRTX.json.gz",
   "bytes": 267973,
