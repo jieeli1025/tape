@@ -12,5 +12,19 @@
   "bars1": 11281,
   "news": 1,
   "report_marks": 8
+ },
+ {
+  "date": "2026-08-10",
+  "ticker": "JWEL",
+  "file": "alpaca_export/2026-08-10/JWEL.json.gz",
+  "bytes": 1507420,
+  "raw_bytes": 10053491,
+  "raw": false,
+  "trades": 887140,
+  "quotes": 223064,
+  "bars10": 2657,
+  "bars1": 25564,
+  "news": 1,
+  "report_marks": 6
  }
 ]
