@@ -166,5 +166,19 @@
   "bars1": 3859,
   "news": 2,
   "report_marks": 6
+ },
+ {
+  "date": "2026-08-25",
+  "ticker": "WLDS",
+  "file": "alpaca_export/2026-08-25/WLDS.json.gz",
+  "bytes": 238966,
+  "raw_bytes": 2237469,
+  "raw": false,
+  "trades": 11938,
+  "quotes": 6775,
+  "bars10": 1983,
+  "bars1": 4446,
+  "news": 1,
+  "report_marks": 5
  }
 ]
