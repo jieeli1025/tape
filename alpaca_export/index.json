@@ -600,5 +600,19 @@
   "bars1": 9543,
   "news": 1,
   "report_marks": 10
+ },
+ {
+  "date": "2026-09-16",
+  "ticker": "YFOR",
+  "file": "alpaca_export/2026-09-16/YFOR.json.gz",
+  "bytes": 434467,
+  "raw_bytes": 4067459,
+  "raw": false,
+  "trades": 30066,
+  "quotes": 26076,
+  "bars10": 2630,
+  "bars1": 8969,
+  "news": 1,
+  "report_marks": 8
  }
 ]
