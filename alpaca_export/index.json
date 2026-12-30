@@ -673,6 +673,20 @@
  },
  {
   "date": "2026-09-18",
+  "ticker": "MEDS",
+  "file": "alpaca_export/2026-09-18/MEDS.json.gz",
+  "bytes": 684972,
+  "raw_bytes": 5409935,
+  "raw": false,
+  "trades": 117149,
+  "quotes": 61765,
+  "bars10": 2142,
+  "bars1": 13179,
+  "news": 1,
+  "report_marks": 4
+ },
+ {
+  "date": "2026-09-18",
   "ticker": "TNMG",
   "file": "alpaca_export/2026-09-18/TNMG.json.gz",
   "bytes": 752842,
