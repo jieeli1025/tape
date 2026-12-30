@@ -54,5 +54,19 @@
   "bars1": 10846,
   "news": 1,
   "report_marks": 11
+ },
+ {
+  "date": "2026-08-17",
+  "ticker": "MYSZ",
+  "file": "alpaca_export/2026-08-17/MYSZ.json.gz",
+  "bytes": 831316,
+  "raw_bytes": 6602007,
+  "raw": false,
+  "trades": 111172,
+  "quotes": 51255,
+  "bars10": 2772,
+  "bars1": 16042,
+  "news": 1,
+  "report_marks": 18
  }
 ]
