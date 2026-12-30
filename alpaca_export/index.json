@@ -796,5 +796,19 @@
   "bars1": 23195,
   "news": 3,
   "report_marks": 13
+ },
+ {
+  "date": "2026-09-24",
+  "ticker": "IMCC",
+  "file": "alpaca_export/2026-09-24/IMCC.json.gz",
+  "bytes": 255650,
+  "raw_bytes": 2274681,
+  "raw": false,
+  "trades": 30975,
+  "quotes": 11798,
+  "bars10": 1768,
+  "bars1": 4749,
+  "news": 2,
+  "report_marks": 6
  }
 ]
