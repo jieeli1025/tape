@@ -883,6 +883,20 @@
  },
  {
   "date": "2026-09-28",
+  "ticker": "MGLD",
+  "file": "alpaca_export/2026-09-28/MGLD.json.gz",
+  "bytes": 82792,
+  "raw_bytes": 943204,
+  "raw": false,
+  "trades": 4606,
+  "quotes": 3509,
+  "bars10": 1029,
+  "bars1": 1663,
+  "news": 1,
+  "report_marks": 5
+ },
+ {
+  "date": "2026-09-28",
   "ticker": "SCYX",
   "file": "alpaca_export/2026-09-28/SCYX.json.gz",
   "bytes": 422306,
