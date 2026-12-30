@@ -110,5 +110,19 @@
   "bars1": 24539,
   "news": 1,
   "report_marks": 14
+ },
+ {
+  "date": "2026-08-24",
+  "ticker": "SGLY",
+  "file": "alpaca_export/2026-08-24/SGLY.json.gz",
+  "bytes": 210575,
+  "raw_bytes": 1932338,
+  "raw": false,
+  "trades": 16931,
+  "quotes": 11528,
+  "bars10": 1678,
+  "bars1": 3859,
+  "news": 2,
+  "report_marks": 6
  }
 ]
