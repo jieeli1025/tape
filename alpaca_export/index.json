@@ -824,5 +824,19 @@
   "bars1": 15431,
   "news": 1,
   "report_marks": 6
+ },
+ {
+  "date": "2026-09-25",
+  "ticker": "MGLD",
+  "file": "alpaca_export/2026-09-25/MGLD.json.gz",
+  "bytes": 379280,
+  "raw_bytes": 4003463,
+  "raw": false,
+  "trades": 56299,
+  "quotes": 26856,
+  "bars10": 1767,
+  "bars1": 9524,
+  "news": 1,
+  "report_marks": 3
  }
 ]
