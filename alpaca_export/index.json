@@ -516,5 +516,19 @@
   "bars1": 3078,
   "news": 1,
   "report_marks": 6
+ },
+ {
+  "date": "2026-09-10",
+  "ticker": "DFNS",
+  "file": "alpaca_export/2026-09-10/DFNS.json.gz",
+  "bytes": 240381,
+  "raw_bytes": 2100476,
+  "raw": false,
+  "trades": 23083,
+  "quotes": 8863,
+  "bars10": 1270,
+  "bars1": 4724,
+  "news": 2,
+  "report_marks": 2
  }
 ]
