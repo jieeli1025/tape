@@ -866,5 +866,19 @@
   "bars1": 17473,
   "news": 1,
   "report_marks": 12
+ },
+ {
+  "date": "2026-09-28",
+  "ticker": "SCYX",
+  "file": "alpaca_export/2026-09-28/SCYX.json.gz",
+  "bytes": 422306,
+  "raw_bytes": 3334845,
+  "raw": false,
+  "trades": 73306,
+  "quotes": 28247,
+  "bars10": 1563,
+  "bars1": 7944,
+  "news": 1,
+  "report_marks": 5
  }
 ]
