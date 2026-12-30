@@ -544,5 +544,19 @@
   "bars1": 4724,
   "news": 2,
   "report_marks": 2
+ },
+ {
+  "date": "2026-09-10",
+  "ticker": "IMNN",
+  "file": "alpaca_export/2026-09-10/IMNN.json.gz",
+  "bytes": 74880,
+  "raw_bytes": 725074,
+  "raw": false,
+  "trades": 3537,
+  "quotes": 2664,
+  "bars10": 734,
+  "bars1": 1341,
+  "news": 1,
+  "report_marks": 1
  }
 ]
