@@ -393,6 +393,20 @@
  },
  {
   "date": "2026-09-04",
+  "ticker": "AOUT",
+  "file": "alpaca_export/2026-09-04/AOUT.json.gz",
+  "bytes": 411989,
+  "raw_bytes": 3510116,
+  "raw": false,
+  "trades": 43802,
+  "quotes": 20241,
+  "bars10": 1952,
+  "bars1": 7858,
+  "news": 1,
+  "report_marks": 7
+ },
+ {
+  "date": "2026-09-04",
   "ticker": "AXNX",
   "file": "alpaca_export/2026-09-04/AXNX.json.gz",
   "bytes": 285046,
