@@ -628,5 +628,19 @@
   "bars1": 11662,
   "news": 1,
   "report_marks": 5
+ },
+ {
+  "date": "2026-09-17",
+  "ticker": "OSTX",
+  "file": "alpaca_export/2026-09-17/OSTX.json.gz",
+  "bytes": 53599,
+  "raw_bytes": 502255,
+  "raw": false,
+  "trades": 4697,
+  "quotes": 4864,
+  "bars10": 548,
+  "bars1": 880,
+  "news": 2,
+  "report_marks": 2
  }
 ]
