@@ -264,5 +264,19 @@
   "bars1": 17304,
   "news": 1,
   "report_marks": 21
+ },
+ {
+  "date": "2026-08-27",
+  "ticker": "YAAS",
+  "file": "alpaca_export/2026-08-27/YAAS.json.gz",
+  "bytes": 569462,
+  "raw_bytes": 4373822,
+  "raw": false,
+  "trades": 268244,
+  "quotes": 92169,
+  "bars10": 1590,
+  "bars1": 10728,
+  "news": 1,
+  "report_marks": 8
  }
 ]
