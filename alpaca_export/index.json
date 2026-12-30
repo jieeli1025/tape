@@ -642,5 +642,19 @@
   "bars1": 880,
   "news": 2,
   "report_marks": 2
+ },
+ {
+  "date": "2026-09-18",
+  "ticker": "DLXY",
+  "file": "alpaca_export/2026-09-18/DLXY.json.gz",
+  "bytes": 625004,
+  "raw_bytes": 5967837,
+  "raw": false,
+  "trades": 50364,
+  "quotes": 26537,
+  "bars10": 2820,
+  "bars1": 13952,
+  "news": 1,
+  "report_marks": 8
  }
 ]
