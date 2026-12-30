@@ -26,5 +26,19 @@
   "bars1": 25564,
   "news": 1,
   "report_marks": 6
+ },
+ {
+  "date": "2026-08-11",
+  "ticker": "WAFU",
+  "file": "alpaca_export/2026-08-11/WAFU.json.gz",
+  "bytes": 821277,
+  "raw_bytes": 7359513,
+  "raw": false,
+  "trades": 114736,
+  "quotes": 136733,
+  "bars10": 2859,
+  "bars1": 18021,
+  "news": 1,
+  "report_marks": 21
  }
 ]
