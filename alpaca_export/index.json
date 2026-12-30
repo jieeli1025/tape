@@ -953,6 +953,20 @@
  },
  {
   "date": "2026-10-01",
+  "ticker": "NAMM",
+  "file": "alpaca_export/2026-10-01/NAMM.json.gz",
+  "bytes": 245059,
+  "raw_bytes": 2328984,
+  "raw": false,
+  "trades": 28928,
+  "quotes": 22260,
+  "bars10": 1508,
+  "bars1": 5073,
+  "news": 2,
+  "report_marks": 7
+ },
+ {
+  "date": "2026-10-01",
   "ticker": "TGE",
   "file": "alpaca_export/2026-10-01/TGE.json.gz",
   "bytes": 314805,
