@@ -267,6 +267,20 @@
  },
  {
   "date": "2026-08-27",
+  "ticker": "PMI",
+  "file": "alpaca_export/2026-08-27/PMI.json.gz",
+  "bytes": 311007,
+  "raw_bytes": 2660025,
+  "raw": false,
+  "trades": 26656,
+  "quotes": 8851,
+  "bars10": 1762,
+  "bars1": 5823,
+  "news": 2,
+  "report_marks": 2
+ },
+ {
+  "date": "2026-08-27",
   "ticker": "YAAS",
   "file": "alpaca_export/2026-08-27/YAAS.json.gz",
   "bytes": 569462,
