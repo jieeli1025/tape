@@ -71,6 +71,20 @@
  },
  {
   "date": "2026-08-21",
+  "ticker": "AIRE",
+  "file": "alpaca_export/2026-08-21/AIRE.json.gz",
+  "bytes": 179647,
+  "raw_bytes": 1644123,
+  "raw": false,
+  "trades": 23946,
+  "quotes": 17654,
+  "bars10": 1164,
+  "bars1": 3522,
+  "news": 1,
+  "report_marks": 10
+ },
+ {
+  "date": "2026-08-21",
   "ticker": "SUGP",
   "file": "alpaca_export/2026-08-21/SUGP.json.gz",
   "bytes": 1252060,
