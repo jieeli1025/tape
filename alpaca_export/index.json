@@ -250,5 +250,19 @@
   "bars1": 2139,
   "news": 1,
   "report_marks": 3
+ },
+ {
+  "date": "2026-08-27",
+  "ticker": "AXNX",
+  "file": "alpaca_export/2026-08-27/AXNX.json.gz",
+  "bytes": 850670,
+  "raw_bytes": 7124219,
+  "raw": false,
+  "trades": 283010,
+  "quotes": 94482,
+  "bars10": 2844,
+  "bars1": 17304,
+  "news": 1,
+  "report_marks": 21
  }
 ]
