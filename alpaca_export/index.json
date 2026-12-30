@@ -334,5 +334,19 @@
   "bars1": 2011,
   "news": 1,
   "report_marks": 8
+ },
+ {
+  "date": "2026-08-31",
+  "ticker": "ZDGE",
+  "file": "alpaca_export/2026-08-31/ZDGE.json.gz",
+  "bytes": 142551,
+  "raw_bytes": 1202776,
+  "raw": false,
+  "trades": 8103,
+  "quotes": 5910,
+  "bars10": 880,
+  "bars1": 2570,
+  "news": 1,
+  "report_marks": 2
  }
 ]
