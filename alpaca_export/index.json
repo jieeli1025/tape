@@ -1,0 +1,16 @@
+[
+ {
+  "date": "2026-08-07",
+  "ticker": "ZYBT",
+  "file": "alpaca_export/2026-08-07/ZYBT.json.gz",
+  "bytes": 539573,
+  "raw_bytes": 4504698,
+  "raw": false,
+  "trades": 90319,
+  "quotes": 35222,
+  "bars10": 2559,
+  "bars1": 11281,
+  "news": 1,
+  "report_marks": 8
+ }
+]
