@@ -85,6 +85,20 @@
  },
  {
   "date": "2026-08-21",
+  "ticker": "SGRX",
+  "file": "alpaca_export/2026-08-21/SGRX.json.gz",
+  "bytes": 167566,
+  "raw_bytes": 1549187,
+  "raw": false,
+  "trades": 8661,
+  "quotes": 4480,
+  "bars10": 955,
+  "bars1": 3492,
+  "news": 1,
+  "report_marks": 2
+ },
+ {
+  "date": "2026-08-21",
   "ticker": "SUGP",
   "file": "alpaca_export/2026-08-21/SUGP.json.gz",
   "bytes": 1252060,
