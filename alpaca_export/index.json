@@ -936,5 +936,19 @@
   "bars1": 1507,
   "news": 1,
   "report_marks": 2
+ },
+ {
+  "date": "2026-09-30",
+  "ticker": "QCLS",
+  "file": "alpaca_export/2026-09-30/QCLS.json.gz",
+  "bytes": 213252,
+  "raw_bytes": 1773178,
+  "raw": false,
+  "trades": 19024,
+  "quotes": 11816,
+  "bars10": 1029,
+  "bars1": 3910,
+  "news": 1,
+  "report_marks": 2
  }
 ]
