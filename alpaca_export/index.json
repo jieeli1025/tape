@@ -754,5 +754,19 @@
   "bars1": 19391,
   "news": 1,
   "report_marks": 4
+ },
+ {
+  "date": "2026-09-22",
+  "ticker": "GRML",
+  "file": "alpaca_export/2026-09-22/GRML.json.gz",
+  "bytes": 1513814,
+  "raw_bytes": 10288172,
+  "raw": false,
+  "trades": 952023,
+  "quotes": 240226,
+  "bars10": 2763,
+  "bars1": 25396,
+  "news": 1,
+  "report_marks": 30
  }
 ]
