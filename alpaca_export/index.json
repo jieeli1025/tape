@@ -978,5 +978,19 @@
   "bars1": 6587,
   "news": 1,
   "report_marks": 3
+ },
+ {
+  "date": "2026-10-02",
+  "ticker": "SORA",
+  "file": "alpaca_export/2026-10-02/SORA.json.gz",
+  "bytes": 261893,
+  "raw_bytes": 2380325,
+  "raw": false,
+  "trades": 14220,
+  "quotes": 6172,
+  "bars10": 1973,
+  "bars1": 4862,
+  "news": 1,
+  "report_marks": 6
  }
 ]
