@@ -768,5 +768,19 @@
   "bars1": 25396,
   "news": 1,
   "report_marks": 30
+ },
+ {
+  "date": "2026-09-22",
+  "ticker": "MASK",
+  "file": "alpaca_export/2026-09-22/MASK.json.gz",
+  "bytes": 240999,
+  "raw_bytes": 2018915,
+  "raw": false,
+  "trades": 27825,
+  "quotes": 19839,
+  "bars10": 1328,
+  "bars1": 4296,
+  "news": 2,
+  "report_marks": 7
  }
 ]
