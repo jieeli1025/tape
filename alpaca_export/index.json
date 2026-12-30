@@ -950,5 +950,19 @@
   "bars1": 3910,
   "news": 1,
   "report_marks": 2
+ },
+ {
+  "date": "2026-10-01",
+  "ticker": "TGE",
+  "file": "alpaca_export/2026-10-01/TGE.json.gz",
+  "bytes": 314805,
+  "raw_bytes": 3139468,
+  "raw": false,
+  "trades": 16880,
+  "quotes": 8598,
+  "bars10": 2367,
+  "bars1": 6587,
+  "news": 1,
+  "report_marks": 3
  }
 ]
