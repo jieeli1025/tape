@@ -572,5 +572,19 @@
   "bars1": 15098,
   "news": 1,
   "report_marks": 3
+ },
+ {
+  "date": "2026-06-16",
+  "ticker": "OPTX",
+  "file": "june_export/2026-06-16/OPTX.json.gz",
+  "bytes": 244750,
+  "raw_bytes": 2043607,
+  "raw": false,
+  "trades": 45215,
+  "quotes": 18859,
+  "bars10": 1293,
+  "bars1": 4419,
+  "news": 1,
+  "report_marks": 2
  }
 ]
