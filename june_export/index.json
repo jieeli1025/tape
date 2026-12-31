@@ -687,6 +687,20 @@
  },
  {
   "date": "2026-06-18",
+  "ticker": "IHT",
+  "file": "june_export/2026-06-18/IHT.json.gz",
+  "bytes": 548982,
+  "raw_bytes": 4474013,
+  "raw": false,
+  "trades": 206286,
+  "quotes": 113803,
+  "bars10": 1897,
+  "bars1": 10779,
+  "news": 1,
+  "report_marks": 6
+ },
+ {
+  "date": "2026-06-18",
   "ticker": "LNKS",
   "file": "june_export/2026-06-18/LNKS.json.gz",
   "bytes": 1271658,
