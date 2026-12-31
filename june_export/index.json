@@ -771,6 +771,20 @@
  },
  {
   "date": "2026-06-22",
+  "ticker": "AIIO",
+  "file": "june_export/2026-06-22/AIIO.json.gz",
+  "bytes": 248247,
+  "raw_bytes": 2310688,
+  "raw": false,
+  "trades": 15984,
+  "quotes": 20033,
+  "bars10": 1587,
+  "bars1": 5011,
+  "news": 0,
+  "report_marks": 6
+ },
+ {
+  "date": "2026-06-22",
   "ticker": "SAGT",
   "file": "june_export/2026-06-22/SAGT.json.gz",
   "bytes": 947269,
