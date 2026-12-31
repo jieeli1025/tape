@@ -866,5 +866,19 @@
   "bars1": 9044,
   "news": 2,
   "report_marks": 10
+ },
+ {
+  "date": "2026-06-25",
+  "ticker": "DRK",
+  "file": "june_export/2026-06-25/DRK.json.gz",
+  "bytes": 149734,
+  "raw_bytes": 1247773,
+  "raw": false,
+  "trades": 15763,
+  "quotes": 11348,
+  "bars10": 926,
+  "bars1": 2633,
+  "news": 1,
+  "report_marks": 2
  }
 ]
