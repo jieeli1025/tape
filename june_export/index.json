@@ -446,5 +446,19 @@
   "bars1": 8044,
   "news": 1,
   "report_marks": 5
+ },
+ {
+  "date": "2026-06-12",
+  "ticker": "MASK",
+  "file": "june_export/2026-06-12/MASK.json.gz",
+  "bytes": 856610,
+  "raw_bytes": 6829749,
+  "raw": false,
+  "trades": 203659,
+  "quotes": 140529,
+  "bars10": 2567,
+  "bars1": 16742,
+  "news": 1,
+  "report_marks": 15
  }
 ]
