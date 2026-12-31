@@ -656,5 +656,19 @@
   "bars1": 18580,
   "news": 4,
   "report_marks": 5
+ },
+ {
+  "date": "2026-06-18",
+  "ticker": "LNKS",
+  "file": "june_export/2026-06-18/LNKS.json.gz",
+  "bytes": 1271658,
+  "raw_bytes": 9768595,
+  "raw": false,
+  "trades": 363911,
+  "quotes": 219428,
+  "bars10": 2879,
+  "bars1": 24594,
+  "news": 2,
+  "report_marks": 22
  }
 ]
