@@ -1037,6 +1037,20 @@
  },
  {
   "date": "2026-07-06",
+  "ticker": "IPW",
+  "file": "june_export/2026-07-06/IPW.json.gz",
+  "bytes": 156427,
+  "raw_bytes": 1288317,
+  "raw": false,
+  "trades": 35035,
+  "quotes": 19473,
+  "bars10": 915,
+  "bars1": 2749,
+  "news": 2,
+  "report_marks": 1
+ },
+ {
+  "date": "2026-07-06",
   "ticker": "MSS",
   "file": "june_export/2026-07-06/MSS.json.gz",
   "bytes": 959615,
