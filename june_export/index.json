@@ -1090,5 +1090,19 @@
   "bars1": 13475,
   "news": 1,
   "report_marks": 7
+ },
+ {
+  "date": "2026-07-07",
+  "ticker": "CRE",
+  "file": "june_export/2026-07-07/CRE.json.gz",
+  "bytes": 263141,
+  "raw_bytes": 2213365,
+  "raw": false,
+  "trades": 43064,
+  "quotes": 17776,
+  "bars10": 1589,
+  "bars1": 4748,
+  "news": 1,
+  "report_marks": 7
  }
 ]
