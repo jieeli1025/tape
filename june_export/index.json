@@ -922,5 +922,19 @@
   "bars1": 11612,
   "news": 2,
   "report_marks": 3
+ },
+ {
+  "date": "2026-06-29",
+  "ticker": "TNMG",
+  "file": "june_export/2026-06-29/TNMG.json.gz",
+  "bytes": 895948,
+  "raw_bytes": 5732197,
+  "raw": false,
+  "trades": 588863,
+  "quotes": 246958,
+  "bars10": 1433,
+  "bars1": 14158,
+  "news": 2,
+  "report_marks": 9
  }
 ]
