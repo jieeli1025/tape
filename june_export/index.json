@@ -194,5 +194,19 @@
   "bars1": 23031,
   "news": 1,
   "report_marks": 9
+ },
+ {
+  "date": "2026-06-04",
+  "ticker": "ROLR",
+  "file": "june_export/2026-06-04/ROLR.json.gz",
+  "bytes": 508422,
+  "raw_bytes": 3628187,
+  "raw": false,
+  "trades": 169276,
+  "quotes": 63656,
+  "bars10": 1306,
+  "bars1": 8979,
+  "news": 1,
+  "report_marks": 7
  }
 ]
