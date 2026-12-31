@@ -939,6 +939,20 @@
  },
  {
   "date": "2026-07-01",
+  "ticker": "CODX",
+  "file": "june_export/2026-07-01/CODX.json.gz",
+  "bytes": 190709,
+  "raw_bytes": 1488511,
+  "raw": false,
+  "trades": 42329,
+  "quotes": 30880,
+  "bars10": 927,
+  "bars1": 3309,
+  "news": 1,
+  "report_marks": 0
+ },
+ {
+  "date": "2026-07-01",
   "ticker": "LHAI",
   "file": "june_export/2026-07-01/LHAI.json.gz",
   "bytes": 795080,
