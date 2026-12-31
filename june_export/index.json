@@ -1230,5 +1230,19 @@
   "bars1": 13015,
   "news": 1,
   "report_marks": 5
+ },
+ {
+  "date": "2026-07-15",
+  "ticker": "LEDS",
+  "file": "june_export/2026-07-15/LEDS.json.gz",
+  "bytes": 198477,
+  "raw_bytes": 1788763,
+  "raw": false,
+  "trades": 10019,
+  "quotes": 9258,
+  "bars10": 1587,
+  "bars1": 3538,
+  "news": 1,
+  "report_marks": 5
  }
 ]
