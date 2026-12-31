@@ -505,6 +505,20 @@
  },
  {
   "date": "2026-06-15",
+  "ticker": "CHAI",
+  "file": "june_export/2026-06-15/CHAI.json.gz",
+  "bytes": 298155,
+  "raw_bytes": 2985796,
+  "raw": false,
+  "trades": 21135,
+  "quotes": 14091,
+  "bars10": 2149,
+  "bars1": 6341,
+  "news": 1,
+  "report_marks": 6
+ },
+ {
+  "date": "2026-06-15",
   "ticker": "CUPR",
   "file": "june_export/2026-06-15/CUPR.json.gz",
   "bytes": 505316,
