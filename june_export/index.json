@@ -558,5 +558,19 @@
   "bars1": 3563,
   "news": 1,
   "report_marks": 10
+ },
+ {
+  "date": "2026-06-16",
+  "ticker": "CRE",
+  "file": "june_export/2026-06-16/CRE.json.gz",
+  "bytes": 855114,
+  "raw_bytes": 6064822,
+  "raw": false,
+  "trades": 337410,
+  "quotes": 112873,
+  "bars10": 2098,
+  "bars1": 15098,
+  "news": 1,
+  "report_marks": 3
  }
 ]
