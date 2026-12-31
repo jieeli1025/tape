@@ -1188,5 +1188,19 @@
   "bars1": 4172,
   "news": 1,
   "report_marks": 8
+ },
+ {
+  "date": "2026-07-13",
+  "ticker": "OLOX",
+  "file": "june_export/2026-07-13/OLOX.json.gz",
+  "bytes": 98809,
+  "raw_bytes": 801794,
+  "raw": false,
+  "trades": 14651,
+  "quotes": 4779,
+  "bars10": 617,
+  "bars1": 1691,
+  "news": 1,
+  "report_marks": 1
  }
 ]
