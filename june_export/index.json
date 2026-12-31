@@ -390,5 +390,19 @@
   "bars1": 1637,
   "news": 1,
   "report_marks": 2
+ },
+ {
+  "date": "2026-06-10",
+  "ticker": "MTEN",
+  "file": "june_export/2026-06-10/MTEN.json.gz",
+  "bytes": 496221,
+  "raw_bytes": 4226482,
+  "raw": false,
+  "trades": 66046,
+  "quotes": 23940,
+  "bars10": 2264,
+  "bars1": 9731,
+  "news": 1,
+  "report_marks": 6
  }
 ]
