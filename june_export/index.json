@@ -393,6 +393,20 @@
  },
  {
   "date": "2026-06-10",
+  "ticker": "CLWT",
+  "file": "june_export/2026-06-10/CLWT.json.gz",
+  "bytes": 459809,
+  "raw_bytes": 3546782,
+  "raw": false,
+  "trades": 151640,
+  "quotes": 71255,
+  "bars10": 1659,
+  "bars1": 8360,
+  "news": 1,
+  "report_marks": 7
+ },
+ {
+  "date": "2026-06-10",
   "ticker": "MTEN",
   "file": "june_export/2026-06-10/MTEN.json.gz",
   "bytes": 496221,
