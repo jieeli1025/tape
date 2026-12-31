@@ -351,6 +351,20 @@
  },
  {
   "date": "2026-06-09",
+  "ticker": "OCC",
+  "file": "june_export/2026-06-09/OCC.json.gz",
+  "bytes": 255596,
+  "raw_bytes": 2123412,
+  "raw": false,
+  "trades": 14184,
+  "quotes": 10854,
+  "bars10": 1617,
+  "bars1": 4359,
+  "news": 1,
+  "report_marks": 2
+ },
+ {
+  "date": "2026-06-09",
   "ticker": "STAK",
   "file": "june_export/2026-06-09/STAK.json.gz",
   "bytes": 367395,
