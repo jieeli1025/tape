@@ -267,6 +267,20 @@
  },
  {
   "date": "2026-06-08",
+  "ticker": "CLIK",
+  "file": "june_export/2026-06-08/CLIK.json.gz",
+  "bytes": 151028,
+  "raw_bytes": 1302764,
+  "raw": false,
+  "trades": 16432,
+  "quotes": 7958,
+  "bars10": 1103,
+  "bars1": 2604,
+  "news": 1,
+  "report_marks": 12
+ },
+ {
+  "date": "2026-06-08",
   "ticker": "GLXG",
   "file": "june_export/2026-06-08/GLXG.json.gz",
   "bytes": 454464,
