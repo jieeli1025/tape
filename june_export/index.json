@@ -71,6 +71,20 @@
  },
  {
   "date": "2026-06-02",
+  "ticker": "CING",
+  "file": "june_export/2026-06-02/CING.json.gz",
+  "bytes": 207093,
+  "raw_bytes": 1673072,
+  "raw": false,
+  "trades": 15179,
+  "quotes": 16707,
+  "bars10": 1144,
+  "bars1": 3622,
+  "news": 1,
+  "report_marks": 8
+ },
+ {
+  "date": "2026-06-02",
   "ticker": "DRK",
   "file": "june_export/2026-06-02/DRK.json.gz",
   "bytes": 669893,
