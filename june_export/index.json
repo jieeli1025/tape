@@ -1,0 +1,16 @@
+[
+ {
+  "date": "2026-06-01",
+  "ticker": "MASK",
+  "file": "june_export/2026-06-01/MASK.json.gz",
+  "bytes": 852518,
+  "raw_bytes": 6528559,
+  "raw": false,
+  "trades": 226923,
+  "quotes": 92060,
+  "bars10": 2726,
+  "bars1": 15772,
+  "news": 1,
+  "report_marks": 15
+ }
+]
