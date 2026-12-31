@@ -981,6 +981,20 @@
  },
  {
   "date": "2026-07-02",
+  "ticker": "CWD",
+  "file": "june_export/2026-07-02/CWD.json.gz",
+  "bytes": 954570,
+  "raw_bytes": 6605289,
+  "raw": false,
+  "trades": 761091,
+  "quotes": 335729,
+  "bars10": 1662,
+  "bars1": 16450,
+  "news": 1,
+  "report_marks": 5
+ },
+ {
+  "date": "2026-07-02",
   "ticker": "DSY",
   "file": "june_export/2026-07-02/DSY.json.gz",
   "bytes": 1200983,
