@@ -253,6 +253,20 @@
  },
  {
   "date": "2026-06-08",
+  "ticker": "BGMS",
+  "file": "june_export/2026-06-08/BGMS.json.gz",
+  "bytes": 374195,
+  "raw_bytes": 3576968,
+  "raw": false,
+  "trades": 23686,
+  "quotes": 15764,
+  "bars10": 2543,
+  "bars1": 7692,
+  "news": 1,
+  "report_marks": 9
+ },
+ {
+  "date": "2026-06-08",
   "ticker": "GLXG",
   "file": "june_export/2026-06-08/GLXG.json.gz",
   "bytes": 454464,
