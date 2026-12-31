@@ -659,6 +659,20 @@
  },
  {
   "date": "2026-06-18",
+  "ticker": "ICCM",
+  "file": "june_export/2026-06-18/ICCM.json.gz",
+  "bytes": 632725,
+  "raw_bytes": 5237001,
+  "raw": false,
+  "trades": 44606,
+  "quotes": 18199,
+  "bars10": 2787,
+  "bars1": 12228,
+  "news": 1,
+  "report_marks": 8
+ },
+ {
+  "date": "2026-06-18",
   "ticker": "LNKS",
   "file": "june_export/2026-06-18/LNKS.json.gz",
   "bytes": 1271658,
