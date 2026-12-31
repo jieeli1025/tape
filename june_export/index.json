@@ -54,5 +54,19 @@
   "bars1": 4095,
   "news": 1,
   "report_marks": 9
+ },
+ {
+  "date": "2026-06-02",
+  "ticker": "GXAI",
+  "file": "june_export/2026-06-02/GXAI.json.gz",
+  "bytes": 693388,
+  "raw_bytes": 5303035,
+  "raw": false,
+  "trades": 394905,
+  "quotes": 302180,
+  "bars10": 1428,
+  "bars1": 13336,
+  "news": 1,
+  "report_marks": 6
  }
 ]
