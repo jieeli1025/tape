@@ -463,6 +463,20 @@
  },
  {
   "date": "2026-06-12",
+  "ticker": "KMRK",
+  "file": "june_export/2026-06-12/KMRK.json.gz",
+  "bytes": 155627,
+  "raw_bytes": 1393859,
+  "raw": false,
+  "trades": 13017,
+  "quotes": 6806,
+  "bars10": 1270,
+  "bars1": 2722,
+  "news": 1,
+  "report_marks": 1
+ },
+ {
+  "date": "2026-06-12",
   "ticker": "MASK",
   "file": "june_export/2026-06-12/MASK.json.gz",
   "bytes": 856610,
