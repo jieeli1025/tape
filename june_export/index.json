@@ -659,6 +659,20 @@
  },
  {
   "date": "2026-06-18",
+  "ticker": "CRVO",
+  "file": "june_export/2026-06-18/CRVO.json.gz",
+  "bytes": 864124,
+  "raw_bytes": 6234144,
+  "raw": false,
+  "trades": 521677,
+  "quotes": 193620,
+  "bars10": 2179,
+  "bars1": 15274,
+  "news": 2,
+  "report_marks": 15
+ },
+ {
+  "date": "2026-06-18",
   "ticker": "ICCM",
   "file": "june_export/2026-06-18/ICCM.json.gz",
   "bytes": 632725,
