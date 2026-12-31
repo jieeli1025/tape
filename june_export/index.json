@@ -1,6 +1,20 @@
 [
  {
   "date": "2026-06-01",
+  "ticker": "AIIO",
+  "file": "june_export/2026-06-01/AIIO.json.gz",
+  "bytes": 891650,
+  "raw_bytes": 7353090,
+  "raw": false,
+  "trades": 217931,
+  "quotes": 118753,
+  "bars10": 2400,
+  "bars1": 18314,
+  "news": 1,
+  "report_marks": 13
+ },
+ {
+  "date": "2026-06-01",
   "ticker": "MASK",
   "file": "june_export/2026-06-01/MASK.json.gz",
   "bytes": 852518,
