@@ -967,6 +967,20 @@
  },
  {
   "date": "2026-07-02",
+  "ticker": "CETX",
+  "file": "june_export/2026-07-02/CETX.json.gz",
+  "bytes": 551929,
+  "raw_bytes": 4084145,
+  "raw": false,
+  "trades": 218640,
+  "quotes": 78840,
+  "bars10": 1333,
+  "bars1": 10188,
+  "news": 1,
+  "report_marks": 3
+ },
+ {
+  "date": "2026-07-02",
   "ticker": "DSY",
   "file": "june_export/2026-07-02/DSY.json.gz",
   "bytes": 1200983,
