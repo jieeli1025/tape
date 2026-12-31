@@ -631,6 +631,20 @@
  },
  {
   "date": "2026-06-17",
+  "ticker": "BNKK",
+  "file": "june_export/2026-06-17/BNKK.json.gz",
+  "bytes": 160528,
+  "raw_bytes": 1476166,
+  "raw": false,
+  "trades": 14205,
+  "quotes": 13217,
+  "bars10": 1270,
+  "bars1": 2949,
+  "news": 1,
+  "report_marks": 2
+ },
+ {
+  "date": "2026-06-17",
   "ticker": "OBAI",
   "file": "june_export/2026-06-17/OBAI.json.gz",
   "bytes": 926195,
