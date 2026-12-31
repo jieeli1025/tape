@@ -628,5 +628,19 @@
   "bars1": 4419,
   "news": 1,
   "report_marks": 2
+ },
+ {
+  "date": "2026-06-17",
+  "ticker": "OBAI",
+  "file": "june_export/2026-06-17/OBAI.json.gz",
+  "bytes": 926195,
+  "raw_bytes": 7680668,
+  "raw": false,
+  "trades": 258088,
+  "quotes": 142226,
+  "bars10": 2822,
+  "bars1": 18580,
+  "news": 4,
+  "report_marks": 5
  }
 ]
