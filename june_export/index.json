@@ -768,5 +768,19 @@
   "bars1": 9187,
   "news": 5,
   "report_marks": 3
+ },
+ {
+  "date": "2026-06-22",
+  "ticker": "SAGT",
+  "file": "june_export/2026-06-22/SAGT.json.gz",
+  "bytes": 947269,
+  "raw_bytes": 8223379,
+  "raw": false,
+  "trades": 187279,
+  "quotes": 220475,
+  "bars10": 2875,
+  "bars1": 20361,
+  "news": 2,
+  "report_marks": 11
  }
 ]
