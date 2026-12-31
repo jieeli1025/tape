@@ -1261,6 +1261,20 @@
  },
  {
   "date": "2026-07-16",
+  "ticker": "IQST",
+  "file": "june_export/2026-07-16/IQST.json.gz",
+  "bytes": 687550,
+  "raw_bytes": 5536918,
+  "raw": false,
+  "trades": 286742,
+  "quotes": 148683,
+  "bars10": 1469,
+  "bars1": 13866,
+  "news": 2,
+  "report_marks": 7
+ },
+ {
+  "date": "2026-07-16",
   "ticker": "RUBI",
   "file": "june_export/2026-07-16/RUBI.json.gz",
   "bytes": 514884,
