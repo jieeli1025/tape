@@ -1177,6 +1177,20 @@
  },
  {
   "date": "2026-07-13",
+  "ticker": "AIIO",
+  "file": "june_export/2026-07-13/AIIO.json.gz",
+  "bytes": 132978,
+  "raw_bytes": 1310589,
+  "raw": false,
+  "trades": 6303,
+  "quotes": 5524,
+  "bars10": 1241,
+  "bars1": 2520,
+  "news": 1,
+  "report_marks": 5
+ },
+ {
+  "date": "2026-07-13",
   "ticker": "AMIX",
   "file": "june_export/2026-07-13/AMIX.json.gz",
   "bytes": 243838,
