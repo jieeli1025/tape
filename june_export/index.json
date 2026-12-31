@@ -85,6 +85,20 @@
  },
  {
   "date": "2026-06-02",
+  "ticker": "CODX",
+  "file": "june_export/2026-06-02/CODX.json.gz",
+  "bytes": 273175,
+  "raw_bytes": 2186268,
+  "raw": false,
+  "trades": 37421,
+  "quotes": 24692,
+  "bars10": 1352,
+  "bars1": 4908,
+  "news": 1,
+  "report_marks": 0
+ },
+ {
+  "date": "2026-06-02",
   "ticker": "DRK",
   "file": "june_export/2026-06-02/DRK.json.gz",
   "bytes": 669893,
