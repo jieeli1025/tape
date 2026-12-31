@@ -393,6 +393,20 @@
  },
  {
   "date": "2026-06-10",
+  "ticker": "CLIK",
+  "file": "june_export/2026-06-10/CLIK.json.gz",
+  "bytes": 213022,
+  "raw_bytes": 1939610,
+  "raw": false,
+  "trades": 16681,
+  "quotes": 9797,
+  "bars10": 1360,
+  "bars1": 4172,
+  "news": 1,
+  "report_marks": 7
+ },
+ {
+  "date": "2026-06-10",
   "ticker": "CLWT",
   "file": "june_export/2026-06-10/CLWT.json.gz",
   "bytes": 459809,
