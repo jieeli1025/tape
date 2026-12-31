@@ -1009,6 +1009,20 @@
  },
  {
   "date": "2026-07-06",
+  "ticker": "CRE",
+  "file": "june_export/2026-07-06/CRE.json.gz",
+  "bytes": 303576,
+  "raw_bytes": 2530515,
+  "raw": false,
+  "trades": 35436,
+  "quotes": 13962,
+  "bars10": 1581,
+  "bars1": 5656,
+  "news": 1,
+  "report_marks": 7
+ },
+ {
+  "date": "2026-07-06",
   "ticker": "MSS",
   "file": "june_export/2026-07-06/MSS.json.gz",
   "bytes": 959615,
