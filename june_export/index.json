@@ -1118,5 +1118,19 @@
   "bars1": 10358,
   "news": 1,
   "report_marks": 8
+ },
+ {
+  "date": "2026-07-07",
+  "ticker": "TVRD",
+  "file": "june_export/2026-07-07/TVRD.json.gz",
+  "bytes": 476387,
+  "raw_bytes": 3275337,
+  "raw": false,
+  "trades": 313970,
+  "quotes": 177613,
+  "bars10": 975,
+  "bars1": 8172,
+  "news": 1,
+  "report_marks": 7
  }
 ]
