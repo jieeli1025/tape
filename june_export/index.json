@@ -26,5 +26,19 @@
   "bars1": 15772,
   "news": 1,
   "report_marks": 15
+ },
+ {
+  "date": "2026-06-01",
+  "ticker": "OCG",
+  "file": "june_export/2026-06-01/OCG.json.gz",
+  "bytes": 227120,
+  "raw_bytes": 1927285,
+  "raw": false,
+  "trades": 18554,
+  "quotes": 12641,
+  "bars10": 1421,
+  "bars1": 4095,
+  "news": 1,
+  "report_marks": 9
  }
 ]
