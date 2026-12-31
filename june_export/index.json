@@ -894,5 +894,19 @@
   "bars1": 23467,
   "news": 1,
   "report_marks": 8
+ },
+ {
+  "date": "2026-06-26",
+  "ticker": "MODD",
+  "file": "june_export/2026-06-26/MODD.json.gz",
+  "bytes": 110337,
+  "raw_bytes": 964134,
+  "raw": false,
+  "trades": 8212,
+  "quotes": 4058,
+  "bars10": 746,
+  "bars1": 2027,
+  "news": 2,
+  "report_marks": 4
  }
 ]
