@@ -71,6 +71,20 @@
  },
  {
   "date": "2026-06-02",
+  "ticker": "DRK",
+  "file": "june_export/2026-06-02/DRK.json.gz",
+  "bytes": 669893,
+  "raw_bytes": 5609999,
+  "raw": false,
+  "trades": 81284,
+  "quotes": 45860,
+  "bars10": 2749,
+  "bars1": 13258,
+  "news": 1,
+  "report_marks": 5
+ },
+ {
+  "date": "2026-06-02",
   "ticker": "GXAI",
   "file": "june_export/2026-06-02/GXAI.json.gz",
   "bytes": 693388,
