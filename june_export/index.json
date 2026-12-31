@@ -1006,5 +1006,19 @@
   "bars1": 23287,
   "news": 1,
   "report_marks": 8
+ },
+ {
+  "date": "2026-07-06",
+  "ticker": "MSS",
+  "file": "june_export/2026-07-06/MSS.json.gz",
+  "bytes": 959615,
+  "raw_bytes": 7621029,
+  "raw": false,
+  "trades": 189002,
+  "quotes": 196899,
+  "bars10": 2810,
+  "bars1": 18362,
+  "news": 1,
+  "report_marks": 11
  }
 ]
