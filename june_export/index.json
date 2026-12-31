@@ -1160,5 +1160,19 @@
   "bars1": 19100,
   "news": 1,
   "report_marks": 16
+ },
+ {
+  "date": "2026-07-10",
+  "ticker": "LUCY",
+  "file": "june_export/2026-07-10/LUCY.json.gz",
+  "bytes": 292359,
+  "raw_bytes": 2857861,
+  "raw": false,
+  "trades": 40265,
+  "quotes": 31177,
+  "bars10": 1579,
+  "bars1": 6470,
+  "news": 1,
+  "report_marks": 6
  }
 ]
