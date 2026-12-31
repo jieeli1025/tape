@@ -589,6 +589,20 @@
  },
  {
   "date": "2026-06-16",
+  "ticker": "OBAI",
+  "file": "june_export/2026-06-16/OBAI.json.gz",
+  "bytes": 909476,
+  "raw_bytes": 5468157,
+  "raw": false,
+  "trades": 738775,
+  "quotes": 294324,
+  "bars10": 1363,
+  "bars1": 13364,
+  "news": 2,
+  "report_marks": 4
+ },
+ {
+  "date": "2026-06-16",
   "ticker": "OPTX",
   "file": "june_export/2026-06-16/OPTX.json.gz",
   "bytes": 244750,
