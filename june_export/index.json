@@ -337,6 +337,20 @@
  },
  {
   "date": "2026-06-09",
+  "ticker": "BNAI",
+  "file": "june_export/2026-06-09/BNAI.json.gz",
+  "bytes": 572978,
+  "raw_bytes": 4718054,
+  "raw": false,
+  "trades": 68838,
+  "quotes": 16359,
+  "bars10": 2342,
+  "bars1": 10901,
+  "news": 1,
+  "report_marks": 4
+ },
+ {
+  "date": "2026-06-09",
   "ticker": "STAK",
   "file": "june_export/2026-06-09/STAK.json.gz",
   "bytes": 367395,
