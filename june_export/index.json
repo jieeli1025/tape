@@ -1216,5 +1216,19 @@
   "bars1": 1691,
   "news": 1,
   "report_marks": 1
+ },
+ {
+  "date": "2026-07-14",
+  "ticker": "LHAI",
+  "file": "june_export/2026-07-14/LHAI.json.gz",
+  "bytes": 661666,
+  "raw_bytes": 5229439,
+  "raw": false,
+  "trades": 209153,
+  "quotes": 114867,
+  "bars10": 1506,
+  "bars1": 13015,
+  "news": 1,
+  "report_marks": 5
  }
 ]
