@@ -1104,5 +1104,19 @@
   "bars1": 4748,
   "news": 1,
   "report_marks": 7
+ },
+ {
+  "date": "2026-07-07",
+  "ticker": "SKIN",
+  "file": "june_export/2026-07-07/SKIN.json.gz",
+  "bytes": 538384,
+  "raw_bytes": 4229240,
+  "raw": false,
+  "trades": 144174,
+  "quotes": 69579,
+  "bars10": 1355,
+  "bars1": 10358,
+  "news": 1,
+  "report_marks": 8
  }
 ]
