@@ -838,5 +838,19 @@
   "bars1": 2148,
   "news": 1,
   "report_marks": 5
+ },
+ {
+  "date": "2026-06-24",
+  "ticker": "FRTT",
+  "file": "june_export/2026-06-24/FRTT.json.gz",
+  "bytes": 878870,
+  "raw_bytes": 6193369,
+  "raw": false,
+  "trades": 529395,
+  "quotes": 176376,
+  "bars10": 1683,
+  "bars1": 15671,
+  "news": 1,
+  "report_marks": 6
  }
 ]
