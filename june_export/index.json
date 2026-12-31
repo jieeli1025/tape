@@ -15,6 +15,20 @@
  },
  {
   "date": "2026-06-01",
+  "ticker": "LSTA",
+  "file": "june_export/2026-06-01/LSTA.json.gz",
+  "bytes": 118960,
+  "raw_bytes": 1077076,
+  "raw": false,
+  "trades": 6470,
+  "quotes": 4679,
+  "bars10": 1169,
+  "bars1": 1939,
+  "news": 2,
+  "report_marks": 4
+ },
+ {
+  "date": "2026-06-01",
   "ticker": "MASK",
   "file": "june_export/2026-06-01/MASK.json.gz",
   "bytes": 852518,
