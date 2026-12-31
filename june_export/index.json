@@ -684,5 +684,19 @@
   "bars1": 24594,
   "news": 2,
   "report_marks": 22
+ },
+ {
+  "date": "2026-06-18",
+  "ticker": "LPA",
+  "file": "june_export/2026-06-18/LPA.json.gz",
+  "bytes": 837474,
+  "raw_bytes": 6836479,
+  "raw": false,
+  "trades": 113617,
+  "quotes": 46714,
+  "bars10": 2856,
+  "bars1": 16669,
+  "news": 1,
+  "report_marks": 4
  }
 ]
