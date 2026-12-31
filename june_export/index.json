@@ -236,5 +236,19 @@
   "bars1": 4131,
   "news": 1,
   "report_marks": 8
+ },
+ {
+  "date": "2026-06-05",
+  "ticker": "MTVA",
+  "file": "june_export/2026-06-05/MTVA.json.gz",
+  "bytes": 763170,
+  "raw_bytes": 6426036,
+  "raw": false,
+  "trades": 124578,
+  "quotes": 61809,
+  "bars10": 2845,
+  "bars1": 15420,
+  "news": 2,
+  "report_marks": 12
  }
 ]
