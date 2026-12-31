@@ -589,6 +589,20 @@
  },
  {
   "date": "2026-06-16",
+  "ticker": "JRSH",
+  "file": "june_export/2026-06-16/JRSH.json.gz",
+  "bytes": 216160,
+  "raw_bytes": 1970495,
+  "raw": false,
+  "trades": 10150,
+  "quotes": 9615,
+  "bars10": 1709,
+  "bars1": 3940,
+  "news": 1,
+  "report_marks": 10
+ },
+ {
+  "date": "2026-06-16",
   "ticker": "OBAI",
   "file": "june_export/2026-06-16/OBAI.json.gz",
   "bytes": 909476,
