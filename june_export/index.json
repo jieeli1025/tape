@@ -964,5 +964,19 @@
   "bars1": 12872,
   "news": 1,
   "report_marks": 6
+ },
+ {
+  "date": "2026-07-02",
+  "ticker": "DSY",
+  "file": "june_export/2026-07-02/DSY.json.gz",
+  "bytes": 1200983,
+  "raw_bytes": 9201321,
+  "raw": false,
+  "trades": 307335,
+  "quotes": 92209,
+  "bars10": 2880,
+  "bars1": 23287,
+  "news": 1,
+  "report_marks": 8
  }
 ]
