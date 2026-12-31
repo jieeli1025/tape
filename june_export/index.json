@@ -1020,5 +1020,19 @@
   "bars1": 18362,
   "news": 1,
   "report_marks": 11
+ },
+ {
+  "date": "2026-07-06",
+  "ticker": "SPHL",
+  "file": "june_export/2026-07-06/SPHL.json.gz",
+  "bytes": 698310,
+  "raw_bytes": 5466008,
+  "raw": false,
+  "trades": 170678,
+  "quotes": 50750,
+  "bars10": 2071,
+  "bars1": 13475,
+  "news": 1,
+  "report_marks": 7
  }
 ]
