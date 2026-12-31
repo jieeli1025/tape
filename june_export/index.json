@@ -183,6 +183,20 @@
  },
  {
   "date": "2026-06-04",
+  "ticker": "AUUD",
+  "file": "june_export/2026-06-04/AUUD.json.gz",
+  "bytes": 478668,
+  "raw_bytes": 4234329,
+  "raw": false,
+  "trades": 70547,
+  "quotes": 60038,
+  "bars10": 2113,
+  "bars1": 9870,
+  "news": 2,
+  "report_marks": 7
+ },
+ {
+  "date": "2026-06-04",
   "ticker": "FOXX",
   "file": "june_export/2026-06-04/FOXX.json.gz",
   "bytes": 1235236,
