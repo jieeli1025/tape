@@ -449,6 +449,20 @@
  },
  {
   "date": "2026-06-12",
+  "ticker": "DSY",
+  "file": "june_export/2026-06-12/DSY.json.gz",
+  "bytes": 852366,
+  "raw_bytes": 6132139,
+  "raw": false,
+  "trades": 384094,
+  "quotes": 139584,
+  "bars10": 2047,
+  "bars1": 15320,
+  "news": 2,
+  "report_marks": 7
+ },
+ {
+  "date": "2026-06-12",
   "ticker": "MASK",
   "file": "june_export/2026-06-12/MASK.json.gz",
   "bytes": 856610,
