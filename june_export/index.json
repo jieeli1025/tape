@@ -1009,6 +1009,20 @@
  },
  {
   "date": "2026-07-06",
+  "ticker": "BJDX",
+  "file": "june_export/2026-07-06/BJDX.json.gz",
+  "bytes": 335204,
+  "raw_bytes": 2704875,
+  "raw": false,
+  "trades": 127388,
+  "quotes": 72983,
+  "bars10": 1208,
+  "bars1": 6399,
+  "news": 1,
+  "report_marks": 6
+ },
+ {
+  "date": "2026-07-06",
   "ticker": "CRE",
   "file": "june_export/2026-07-06/CRE.json.gz",
   "bytes": 303576,
