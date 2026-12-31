@@ -362,5 +362,19 @@
   "bars1": 6613,
   "news": 1,
   "report_marks": 5
+ },
+ {
+  "date": "2026-06-09",
+  "ticker": "ZENA",
+  "file": "june_export/2026-06-09/ZENA.json.gz",
+  "bytes": 83631,
+  "raw_bytes": 904089,
+  "raw": false,
+  "trades": 3997,
+  "quotes": 11820,
+  "bars10": 933,
+  "bars1": 1637,
+  "news": 1,
+  "report_marks": 2
  }
 ]
