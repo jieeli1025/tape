@@ -334,5 +334,19 @@
   "bars1": 18551,
   "news": 1,
   "report_marks": 8
+ },
+ {
+  "date": "2026-06-09",
+  "ticker": "STAK",
+  "file": "june_export/2026-06-09/STAK.json.gz",
+  "bytes": 367395,
+  "raw_bytes": 3011179,
+  "raw": false,
+  "trades": 27018,
+  "quotes": 14992,
+  "bars10": 2060,
+  "bars1": 6613,
+  "news": 1,
+  "report_marks": 5
  }
 ]
