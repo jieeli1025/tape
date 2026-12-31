@@ -1275,6 +1275,20 @@
  },
  {
   "date": "2026-07-16",
+  "ticker": "JTAI",
+  "file": "june_export/2026-07-16/JTAI.json.gz",
+  "bytes": 591928,
+  "raw_bytes": 5325780,
+  "raw": false,
+  "trades": 53279,
+  "quotes": 20600,
+  "bars10": 2815,
+  "bars1": 12427,
+  "news": 3,
+  "report_marks": 3
+ },
+ {
+  "date": "2026-07-16",
   "ticker": "RUBI",
   "file": "june_export/2026-07-16/RUBI.json.gz",
   "bytes": 514884,
