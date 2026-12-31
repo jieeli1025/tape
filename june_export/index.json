@@ -1146,5 +1146,19 @@
   "bars1": 10927,
   "news": 1,
   "report_marks": 7
+ },
+ {
+  "date": "2026-07-09",
+  "ticker": "RPGL",
+  "file": "june_export/2026-07-09/RPGL.json.gz",
+  "bytes": 887846,
+  "raw_bytes": 7743411,
+  "raw": false,
+  "trades": 153105,
+  "quotes": 161672,
+  "bars10": 2867,
+  "bars1": 19100,
+  "news": 1,
+  "report_marks": 16
  }
 ]
