@@ -141,6 +141,20 @@
  },
  {
   "date": "2026-06-03",
+  "ticker": "MSAI",
+  "file": "june_export/2026-06-03/MSAI.json.gz",
+  "bytes": 529171,
+  "raw_bytes": 3765468,
+  "raw": false,
+  "trades": 220027,
+  "quotes": 72198,
+  "bars10": 1358,
+  "bars1": 9326,
+  "news": 1,
+  "report_marks": 1
+ },
+ {
+  "date": "2026-06-03",
   "ticker": "XOS",
   "file": "june_export/2026-06-03/XOS.json.gz",
   "bytes": 1572220,
