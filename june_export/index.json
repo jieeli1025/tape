@@ -449,6 +449,20 @@
  },
  {
   "date": "2026-06-12",
+  "ticker": "ASBP",
+  "file": "june_export/2026-06-12/ASBP.json.gz",
+  "bytes": 407689,
+  "raw_bytes": 3024283,
+  "raw": false,
+  "trades": 144631,
+  "quotes": 34688,
+  "bars10": 1286,
+  "bars1": 7311,
+  "news": 1,
+  "report_marks": 1
+ },
+ {
+  "date": "2026-06-12",
   "ticker": "DSY",
   "file": "june_export/2026-06-12/DSY.json.gz",
   "bytes": 852366,
