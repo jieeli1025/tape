@@ -1174,5 +1174,19 @@
   "bars1": 6470,
   "news": 1,
   "report_marks": 6
+ },
+ {
+  "date": "2026-07-13",
+  "ticker": "AMIX",
+  "file": "june_export/2026-07-13/AMIX.json.gz",
+  "bytes": 243838,
+  "raw_bytes": 1869031,
+  "raw": false,
+  "trades": 54520,
+  "quotes": 22255,
+  "bars10": 1179,
+  "bars1": 4172,
+  "news": 1,
+  "report_marks": 8
  }
 ]
