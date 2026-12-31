@@ -505,6 +505,20 @@
  },
  {
   "date": "2026-06-15",
+  "ticker": "CUPR",
+  "file": "june_export/2026-06-15/CUPR.json.gz",
+  "bytes": 505316,
+  "raw_bytes": 3270759,
+  "raw": false,
+  "trades": 563215,
+  "quotes": 150603,
+  "bars10": 1546,
+  "bars1": 7595,
+  "news": 1,
+  "report_marks": 7
+ },
+ {
+  "date": "2026-06-15",
   "ticker": "GELS",
   "file": "june_export/2026-06-15/GELS.json.gz",
   "bytes": 942628,
