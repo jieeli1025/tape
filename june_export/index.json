@@ -852,5 +852,19 @@
   "bars1": 15671,
   "news": 1,
   "report_marks": 6
+ },
+ {
+  "date": "2026-06-24",
+  "ticker": "SKYQ",
+  "file": "june_export/2026-06-24/SKYQ.json.gz",
+  "bytes": 469352,
+  "raw_bytes": 3842920,
+  "raw": false,
+  "trades": 132368,
+  "quotes": 78252,
+  "bars10": 1721,
+  "bars1": 9044,
+  "news": 2,
+  "report_marks": 10
  }
 ]
