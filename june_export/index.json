@@ -810,5 +810,19 @@
   "bars1": 15998,
   "news": 1,
   "report_marks": 10
+ },
+ {
+  "date": "2026-06-23",
+  "ticker": "ICCM",
+  "file": "june_export/2026-06-23/ICCM.json.gz",
+  "bytes": 440138,
+  "raw_bytes": 3524095,
+  "raw": false,
+  "trades": 81307,
+  "quotes": 32810,
+  "bars10": 1849,
+  "bars1": 8210,
+  "news": 1,
+  "report_marks": 5
  }
 ]
