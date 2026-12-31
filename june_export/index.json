@@ -250,5 +250,19 @@
   "bars1": 15420,
   "news": 2,
   "report_marks": 12
+ },
+ {
+  "date": "2026-06-08",
+  "ticker": "GLXG",
+  "file": "june_export/2026-06-08/GLXG.json.gz",
+  "bytes": 454464,
+  "raw_bytes": 4113550,
+  "raw": false,
+  "trades": 42091,
+  "quotes": 44172,
+  "bars10": 2390,
+  "bars1": 9323,
+  "news": 1,
+  "report_marks": 6
  }
 ]
