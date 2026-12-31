@@ -673,6 +673,20 @@
  },
  {
   "date": "2026-06-18",
+  "ticker": "CLWT",
+  "file": "june_export/2026-06-18/CLWT.json.gz",
+  "bytes": 174920,
+  "raw_bytes": 1758890,
+  "raw": false,
+  "trades": 6635,
+  "quotes": 5057,
+  "bars10": 1767,
+  "bars1": 3278,
+  "news": 1,
+  "report_marks": 10
+ },
+ {
+  "date": "2026-06-18",
   "ticker": "CRVO",
   "file": "june_export/2026-06-18/CRVO.json.gz",
   "bytes": 864124,
