@@ -908,5 +908,19 @@
   "bars1": 2027,
   "news": 2,
   "report_marks": 4
+ },
+ {
+  "date": "2026-06-29",
+  "ticker": "STI",
+  "file": "june_export/2026-06-29/STI.json.gz",
+  "bytes": 612654,
+  "raw_bytes": 5040767,
+  "raw": false,
+  "trades": 69187,
+  "quotes": 17549,
+  "bars10": 2574,
+  "bars1": 11612,
+  "news": 2,
+  "report_marks": 3
  }
 ]
