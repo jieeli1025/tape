@@ -575,6 +575,20 @@
  },
  {
   "date": "2026-06-16",
+  "ticker": "CRVO",
+  "file": "june_export/2026-06-16/CRVO.json.gz",
+  "bytes": 1162481,
+  "raw_bytes": 8697721,
+  "raw": false,
+  "trades": 787551,
+  "quotes": 398781,
+  "bars10": 2875,
+  "bars1": 21603,
+  "news": 1,
+  "report_marks": 10
+ },
+ {
+  "date": "2026-06-16",
   "ticker": "OPTX",
   "file": "june_export/2026-06-16/OPTX.json.gz",
   "bytes": 244750,
