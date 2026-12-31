@@ -502,5 +502,19 @@
   "bars1": 16742,
   "news": 1,
   "report_marks": 15
+ },
+ {
+  "date": "2026-06-15",
+  "ticker": "GELS",
+  "file": "june_export/2026-06-15/GELS.json.gz",
+  "bytes": 942628,
+  "raw_bytes": 7638096,
+  "raw": false,
+  "trades": 281301,
+  "quotes": 220687,
+  "bars10": 2618,
+  "bars1": 18884,
+  "news": 1,
+  "report_marks": 9
  }
 ]
