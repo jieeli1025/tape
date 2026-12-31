@@ -68,5 +68,19 @@
   "bars1": 13336,
   "news": 1,
   "report_marks": 6
+ },
+ {
+  "date": "2026-06-02",
+  "ticker": "OSTX",
+  "file": "june_export/2026-06-02/OSTX.json.gz",
+  "bytes": 93987,
+  "raw_bytes": 871292,
+  "raw": false,
+  "trades": 4058,
+  "quotes": 4704,
+  "bars10": 913,
+  "bars1": 1578,
+  "news": 1,
+  "report_marks": 4
  }
 ]
