@@ -659,6 +659,20 @@
  },
  {
   "date": "2026-06-18",
+  "ticker": "CDT",
+  "file": "june_export/2026-06-18/CDT.json.gz",
+  "bytes": 681751,
+  "raw_bytes": 4682266,
+  "raw": false,
+  "trades": 591299,
+  "quotes": 291058,
+  "bars10": 1213,
+  "bars1": 11677,
+  "news": 2,
+  "report_marks": 4
+ },
+ {
+  "date": "2026-06-18",
   "ticker": "CRVO",
   "file": "june_export/2026-06-18/CRVO.json.gz",
   "bytes": 864124,
