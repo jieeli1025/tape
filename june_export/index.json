@@ -880,5 +880,19 @@
   "bars1": 2633,
   "news": 1,
   "report_marks": 2
+ },
+ {
+  "date": "2026-06-26",
+  "ticker": "IVF",
+  "file": "june_export/2026-06-26/IVF.json.gz",
+  "bytes": 1144724,
+  "raw_bytes": 9360239,
+  "raw": false,
+  "trades": 346092,
+  "quotes": 303221,
+  "bars10": 2880,
+  "bars1": 23467,
+  "news": 1,
+  "report_marks": 8
  }
 ]
