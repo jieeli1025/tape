@@ -1258,5 +1258,19 @@
   "bars1": 1590,
   "news": 2,
   "report_marks": 3
+ },
+ {
+  "date": "2026-07-16",
+  "ticker": "RUBI",
+  "file": "june_export/2026-07-16/RUBI.json.gz",
+  "bytes": 514884,
+  "raw_bytes": 3562846,
+  "raw": false,
+  "trades": 271797,
+  "quotes": 84433,
+  "bars10": 1194,
+  "bars1": 8842,
+  "news": 2,
+  "report_marks": 8
  }
 ]
