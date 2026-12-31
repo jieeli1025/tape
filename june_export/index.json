@@ -432,5 +432,19 @@
   "bars1": 9731,
   "news": 1,
   "report_marks": 6
+ },
+ {
+  "date": "2026-06-10",
+  "ticker": "XOS",
+  "file": "june_export/2026-06-10/XOS.json.gz",
+  "bytes": 422043,
+  "raw_bytes": 3683475,
+  "raw": false,
+  "trades": 26727,
+  "quotes": 15107,
+  "bars10": 2502,
+  "bars1": 8044,
+  "news": 1,
+  "report_marks": 5
  }
 ]
