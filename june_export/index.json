@@ -295,6 +295,20 @@
  },
  {
   "date": "2026-06-08",
+  "ticker": "IQST",
+  "file": "june_export/2026-06-08/IQST.json.gz",
+  "bytes": 88433,
+  "raw_bytes": 788876,
+  "raw": false,
+  "trades": 13462,
+  "quotes": 12032,
+  "bars10": 611,
+  "bars1": 1620,
+  "news": 1,
+  "report_marks": 0
+ },
+ {
+  "date": "2026-06-08",
   "ticker": "SKYQ",
   "file": "june_export/2026-06-08/SKYQ.json.gz",
   "bytes": 338933,
